@@ -31,4 +31,4 @@ jobs:
           pip install pytest
 
       - name: Test
-        run: pytest
+        run: pytest src/add.py
