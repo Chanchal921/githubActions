@@ -28,10 +28,8 @@ jobs:
 
       - name: Build
         run: |
-          if [ -f pyproject.toml ] || [ -f setup.py ]; then
-            python -m pip install build
-            python -m build
-          fi
+          python -m pip install --upgrade pip
+          pip install pytest
 
       - name: Test
         run: pytest
